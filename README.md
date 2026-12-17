@@ -46,7 +46,7 @@ Pronto! Toda vez que você clicar em **Iniciar**, o Prism Launcher sincroniza os
 
 ### Multiplayer, Qualidade de Vida & Visual
 * **Simple Voice Chat** *(chat de voz por proximidade)* + **e4mc** *(abrir para LAN sem VPN)*
-* **Corpse**, **Cosmetic Armor Reworked**, **InventoryHUD+**, **VeinMiner**, **FallingTree**, **Carry On**, **Emotecraft** & **What Are They Up To (Watut)**
+* **MikasRevs Phone**, **Corpse**, **InventoryHUD+**, **VeinMiner**, **FallingTree**, **Carry On**, **Emotecraft** & **What Are They Up To (Watut)**
 * **Xaero's Minimap & World Map**, **EMI + JEI**, **Jade**, **AppleSkin**, **Just Zoom**, **Sound Physics Remastered** & **LambDynamicLights**
 * **Performance:** `Sodium` + `Iris` + `Lithium` + `ModernFix` + `FerriteCore` + `ImmediatelyFast` + `EntityCulling`
 * **Texturas & Shaders inclusos:** `Whimscape`, `Faithful 32x`, `Default Dark Mode` e `MakeUp - Ultra Fast`
@@ -56,4 +56,16 @@ Pronto! Toda vez que você clicar em **Iniciar**, o Prism Launcher sincroniza os
 ## Dicas rápidas
 
 * **Texturas recomendadas:** em *Opções → Pacotes de Recursos*, ative **Whimscape** *(ou **Faithful 32x**)* + **Default Dark Mode**.
-* **Chat de voz no multiplayer:** o *Simple Voice Chat* usa porta UDP (`24454`). Conectando via **Tailscale** (`IP:PORTA`) o chat de voz funciona direto.
+* **Chat de voz no multiplayer:** o *Simple Voice Chat* já vem configurado no servidor; é só entrar e apertar `V` para abrir o menu.
+
+---
+
+## Servidor dedicado
+
+O pack tem um servidor próprio rodando 24/7 (Debian + Docker, imagem `itzg/minecraft-server`, NeoForge `21.1.268`).
+
+* **Acesso:** peça o endereço ao admin. O servidor usa **whitelist**, então seu nick precisa ser liberado antes.
+* **Contas:** aceita contas originais e não-originais. Skins são restauradas pelo **SkinRestorer** (use `/skin` para trocar).
+* **Chat de voz:** funciona direto pelo túnel, sem configurar nada no cliente.
+* **Backups:** o mundo é salvo automaticamente todo dia às 03:00 (últimos 7 dias guardados).
+* **Mods só do servidor:** `SkinRestorer` (não precisa instalar no cliente).
