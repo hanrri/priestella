@@ -231,11 +231,6 @@ hash = "05e9852efb4296a409e9f4a59ca3e8b6f96315cca500173c12e6018a10acba66"
 metafile = true
 
 [[files]]
-file = "mods/cosmeticarmorreworkedforked-neoforge-1.21.1-0.0.4.pw.toml"
-hash = "fbf3f7d47f49da59e718926bde4c8ff766c533dd3fde97699eeaab0b50b66250"
-metafile = true
-
-[[files]]
 file = "mods/create-1.21.1-6.0.10.pw.toml"
 hash = "393bcb40b88ae000076c32b3573ee814471e7f5f7403e6c9cd2d9ddb5a2539ce"
 metafile = true
