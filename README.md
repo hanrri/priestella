@@ -51,6 +51,7 @@ O repositório mudou de `hanrri-modpack` para `priestella`. O endereço antigo a
 * **Born in Chaos** — noites e cavernas mais perigosas com novos monstros e equipamentos (*Dark Metal*).
 * **Apotheosis** — mini-bosses raros com loot especial, encantamentos avançados e *World Tiers*.
 * **Mowzie's Mobs**, **Enhanced AI** & **Better Combat**.
+  * *No Enhanced AI estão desligados: animais pacíficos atacando, creepers que se lançam no jogador e creepers que ficam rodeando o alvo.*
 
 ### Multiplayer, Qualidade de Vida & Visual
 * **Simple Voice Chat** *(chat de voz por proximidade)* + **e4mc** *(abrir para LAN sem VPN)*

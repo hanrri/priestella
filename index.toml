@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/enhancedai/server.toml"
+hash = "80022d73b39125601b9654c36a073ea54b571326f172622d291accfcbf1c975a"
+
+[[files]]
 file = "mods/Apotheosis-1.21.1-8.9.0.pw.toml"
 hash = "f6a96e06690ecf326187e683f15d83ed85bc9e7f6c7aec84d3e507524093abf1"
 metafile = true
