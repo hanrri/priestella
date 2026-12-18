@@ -1,4 +1,6 @@
-# Hanrri Tech & Adventure (Minecraft 1.21.1 — NeoForge)
+# Priestella (Minecraft 1.21.1 — NeoForge)
+
+> *Priestella, a Cidade das Comportas d'Água de Re:Zero: engenharia, mecanismos e aventura.*
 
 Modpack focado em **tecnologia, exploração, novos minérios, desafios e multiplayer com amigos**, otimizado para rodar liso a 60 FPS (inclusive em iGPU).
 
@@ -16,10 +18,16 @@ Modpack focado em **tecnologia, exploração, novos minérios, desafios e multip
 4. Em **Editar → Configurações → Comandos Personalizados**, marque a caixa e cole no **Comando de pré-lançamento**:
 
 ```text
-"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/hanrri/hanrri-modpack/main/pack.toml
+"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/hanrri/priestella/main/pack.toml
 ```
 
 Pronto! Toda vez que você clicar em **Iniciar**, o Prism Launcher sincroniza os mods automaticamente com este repositório.
+
+---
+
+### Já tinha instalado com o nome antigo?
+
+O repositório mudou de `hanrri-modpack` para `priestella`. O endereço antigo ainda redireciona, mas atualize o **Comando de pré-lançamento** da sua instância para o endereço novo acima. Se quiser, renomeie a instância no Prism para `Priestella`. Mundos e configurações não mudam.
 
 ---
 
