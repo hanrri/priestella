@@ -57,13 +57,18 @@ O repositório mudou de `hanrri-modpack` para `priestella`. O endereço antigo a
 * **MikasRevs Phone**, **Corpse**, **InventoryHUD+**, **VeinMiner**, **FallingTree**, **Carry On**, **Emotecraft** & **What Are They Up To (Watut)**
 * **Xaero's Minimap & World Map**, **EMI + JEI**, **Jade**, **AppleSkin**, **Just Zoom**, **Sound Physics Remastered** & **LambDynamicLights**
 * **Performance:** `Sodium` + `Iris` + `Lithium` + `ModernFix` + `FerriteCore` + `ImmediatelyFast` + `EntityCulling`
-* **Texturas & Shaders inclusos:** `Whimscape`, `Faithful 32x`, `Default Dark Mode` e `MakeUp - Ultra Fast`
+* **Texturas inclusas:**
+  * *Estilo base (escolha um):* `Whimscape`, `Faithful 32x` ou `Bare Bones` (visual dos trailers)
+  * *Visual:* `Fresh Animations` (mobs animados, com `EMF` + `ETF`), `Better Leaves` (folhas volumosas), `Fancy Crops` (plantações mais bonitas), `Fast Better Grass` (grama nas laterais dos blocos), `Enchant Icons` (ícones e cores nos encantamentos), `Simple Grass Flowers` e `Ashen Simple Glass`
+  * *Conforto:* `Default Dark Mode` e `Low On Fire` (fogo menor na tela)
+* **Shaders inclusos:** `Complementary Reimagined` (bonito) e `MakeUp - Ultra Fast` (leve)
 
 ---
 
 ## Dicas rápidas
 
-* **Texturas recomendadas:** em *Opções → Pacotes de Recursos*, ative **Whimscape** *(ou **Faithful 32x**)* + **Default Dark Mode**.
+* **Texturas recomendadas:** em *Opções → Pacotes de Recursos*, ative nesta ordem (de cima para baixo): **Low On Fire**, **Enchant Icons**, **Fresh Animations**, **Fancy Crops**, **Better Leaves**, **Fast Better Grass**, **Default Dark Mode** e, por último, o estilo base (**Whimscape**, **Faithful 32x** ou **Bare Bones**).
+* **PC mais fraco (iGPU)?** Se o FPS cair, desligue primeiro o **Better Leaves** e depois o **Fresh Animations**.
 * **Dormir no servidor:** basta **1 jogador** dormir para passar a noite.
 * **Chat de voz no multiplayer:** o *Simple Voice Chat* já vem configurado no servidor; é só entrar e apertar `V` para abrir o menu.
 

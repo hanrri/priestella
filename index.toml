@@ -489,3 +489,48 @@ metafile = true
 file = "shaderpacks/MakeUp-UltraFast-9.6b.pw.toml"
 hash = "ad3cbcadac1866909973247d3a8e53563f1289ef946e2227f8cc301864bcc9f8"
 metafile = true
+
+[[files]]
+file = "mods/entity_texture_features-7.2.10-1.21-neoforge.pw.toml"
+hash = "dc5c9f4404b611fa9e09d88ce249466269b91b0f7a2f6ecb53614929e648ca51"
+metafile = true
+
+[[files]]
+file = "mods/entity_model_features-3.3.16-1.21-neoforge.pw.toml"
+hash = "f8b1d6abccfb3f34bedfdd255cdbb3861ad0361198dfb77871be30938f44204f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/enchant icons 1.21 v1.3.pw.toml"
+hash = "8e7ab017bb79318e577c406d37e7f94ad680952879dd3939b6df8c2012dc99bd"
+metafile = true
+
+[[files]]
+file = "resourcepacks/LowOnFire-v26.2.pw.toml"
+hash = "d2d81ca81377134dfcd03290dde9d5fc9009b7fec8ad515cbce50816efb61417"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Fast Better Grass.pw.toml"
+hash = "1cd900f550860ae4c4c1e58f6390dfd1de2cd88dcd24925de46a5f86b0e17a5a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/FreshAnimations_v1.11.2_1.20+.pw.toml"
+hash = "ac4fe19518fe32c3270840a9693752462be81e67ccf9b3a96e2fcc049a801fa8"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Fancy Crops v1.3.pw.toml"
+hash = "83a78ed22b90b7a261ae8b0094e9bb5521601e861bfcad9a603f05d1e008a6e5"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Better-Leaves-9.6.pw.toml"
+hash = "9ed55aac672c4413168741c98dfc2f8f266ec05819570f2825006513a7040a1b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Bare Bones 1.21.11.pw.toml"
+hash = "b63ac03ce9095dffc018b17bb16ed3721fddf8beac427f6f9651413e3bb0708a"
+metafile = true
