@@ -50,8 +50,7 @@ O repositório mudou de `hanrri-modpack` para `priestella`. O endereço antigo a
 * **L_Ender's Cataclysm** — dungeons gigantes e bosses de endgame.
 * **Born in Chaos** — noites e cavernas mais perigosas com novos monstros e equipamentos (*Dark Metal*).
 * **Apotheosis** — mini-bosses raros com loot especial, encantamentos avançados e *World Tiers*.
-* **Mowzie's Mobs**, **Enhanced AI** & **Better Combat**.
-  * *No Enhanced AI estão desligados: animais pacíficos atacando, creepers que se lançam no jogador e creepers que ficam rodeando o alvo.*
+* **Mowzie's Mobs** & **Better Combat**.
 
 ### Multiplayer, Qualidade de Vida & Visual
 * **Simple Voice Chat** *(chat de voz por proximidade)* + **e4mc** *(abrir para LAN sem VPN)*
@@ -65,6 +64,7 @@ O repositório mudou de `hanrri-modpack` para `priestella`. O endereço antigo a
 ## Dicas rápidas
 
 * **Texturas recomendadas:** em *Opções → Pacotes de Recursos*, ative **Whimscape** *(ou **Faithful 32x**)* + **Default Dark Mode**.
+* **Dormir no servidor:** basta **1 jogador** dormir para passar a noite.
 * **Chat de voz no multiplayer:** o *Simple Voice Chat* já vem configurado no servidor; é só entrar e apertar `V` para abrir o menu.
 
 ---

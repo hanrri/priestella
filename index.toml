@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/enhancedai/server.toml"
-hash = "80022d73b39125601b9654c36a073ea54b571326f172622d291accfcbf1c975a"
-
-[[files]]
 file = "mods/Apotheosis-1.21.1-8.9.0.pw.toml"
 hash = "f6a96e06690ecf326187e683f15d83ed85bc9e7f6c7aec84d3e507524093abf1"
 metafile = true
@@ -270,11 +266,6 @@ hash = "af098163db19a7ad5e6d4c63cf0de563031cec92fc345dea846e09a638c5ae82"
 metafile = true
 
 [[files]]
-file = "mods/enhancedai-4.3.8.1.pw.toml"
-hash = "d0a54aef7b913a4d41770b4809014facaea1e29942e261639391d93ff84d133f"
-metafile = true
-
-[[files]]
 file = "mods/entityculling-neoforge-1.12.3-mc1.21.1.pw.toml"
 hash = "dffb3d4435a6bc99014aef133f64659a5ba966f00aa20dd049408bd77d4ab9bd"
 metafile = true
@@ -302,11 +293,6 @@ metafile = true
 [[files]]
 file = "mods/immersiveores-1.21.1-1.2.1.pw.toml"
 hash = "76d32b19a6be301ee73bdb0181911e9960a011313fb9d1273ad399c5a8d01447"
-metafile = true
-
-[[files]]
-file = "mods/insanelib-2.5.9.0.pw.toml"
-hash = "bcd2a25ef3a5ed1e153fee89dbd97aa81371b60837a5d1d39f5483d394392e06"
 metafile = true
 
 [[files]]
