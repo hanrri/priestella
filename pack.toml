@@ -1,12 +1,12 @@
 name = "Priestella"
 author = "hanrri"
-version = "1.10.0"
+version = "1.11.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "807de9ea27a3f34a49026af1613caa240610c7252e016d611e3e5aee77a643bc"
+hash = "a02c8f1acab7fc61365d47722251ff3646c79d57b8c9aff23b0c656d9ede57fb"
 
 [versions]
 minecraft = "1.21.1"

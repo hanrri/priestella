@@ -35,6 +35,8 @@ O repositório mudou de `hanrri-modpack` para `priestella`. O endereço antigo a
 
 ### Tecnologia, Armazenamento & Minérios
 * **Create** + **Create: Enchantment Industry** — automação mecânica, trens, farms e XP líquido.
+* **Create Stuff 'N Additions** — jetpacks, exoesqueleto e gadgets movidos a Create. O *Curios Jetpack* vai num slot de costas próprio, sem ocupar o peitoral nem o lugar da mochila.
+* **Flux Networks** — energia sem fio entre as máquinas.
 * **Mekanism** *(+ Generators & Tools)* — energia, processamento de minérios, Ósmio e equipamentos avançados.
 * **Tom's Simple Storage**, **Functional Storage** & **Applied Energistics 2 (AE2)** — do armazenamento de baús conectados no início até rede digital no endgame.
 * **Silent Gear** + **Silent's Gems** + **Immersive Ores** — novos minérios/gemas e ferramentas/armaduras modulares.
@@ -43,18 +45,20 @@ O repositório mudou de `hanrri-modpack` para `priestella`. O endereço antigo a
 * **Terralith** — biomas e geração de mundo reformulados.
 * **ChoiceTheorem's Overhauled Village (`CTOV`)** + **Towns and Towers** — vilas únicas por bioma.
 * **Coleção YUNG's completa** — Dungeons, Mineshafts, Strongholds, Fortalezas do Nether, Templos, Monumentos Oceânicos, Cabanas de Bruxa e Ilha do End refeitos.
-* **Structory** *(+ Towers)* & **Explorify** — ruínas, torres e estruturas Vanilla+.
+* **Structory** *(+ Towers)*, **Explorify** & **Dungeons and Taverns** — ruínas, torres, tavernas e masmorras Vanilla+.
+* **Brazil and Things** — capivara, Saci, quero-quero, camisas de time, guaraná, miojo e o *Bar do Zé*.
 * **Waystones**, **Sophisticated Backpacks**, **Lootr**, **Artifacts**, **Farmer's Delight**, **Nature's Compass** & **Explorer's Compass**.
 
 ### Bosses, Combate & Dificuldade
 * **L_Ender's Cataclysm** — dungeons gigantes e bosses de endgame.
 * **Born in Chaos** — noites e cavernas mais perigosas com novos monstros e equipamentos (*Dark Metal*).
 * **Apotheosis** — mini-bosses raros com loot especial, encantamentos avançados e *World Tiers*.
-* **Mowzie's Mobs** & **Better Combat**.
+* **Mowzie's Mobs**, **Enhanced AI** & **Better Combat**.
+  * *No Enhanced AI estão desligados: animais pacíficos atacando, creepers que se lançam ou ficam rodeando, mobs quebrando blocos ou veículos.*
 
 ### Multiplayer, Qualidade de Vida & Visual
 * **Simple Voice Chat** *(chat de voz por proximidade)* + **e4mc** *(abrir para LAN sem VPN)*
-* **MikasRevs Phone**, **Corpse**, **InventoryHUD+**, **VeinMiner**, **FallingTree**, **Carry On**, **Emotecraft** & **What Are They Up To (Watut)**
+* **Bridging Mod** *(colocar blocos na frente/embaixo sem mirar no bloco, como no Bedrock)*, **MikasRevs Phone**, **Corpse**, **InventoryHUD+**, **VeinMiner**, **FallingTree**, **Carry On**, **Emotecraft** & **What Are They Up To (Watut)**
 * **Xaero's Minimap & World Map**, **EMI + JEI**, **Jade**, **AppleSkin**, **Just Zoom**, **Sound Physics Remastered** & **LambDynamicLights**
 * **Performance:** `Sodium` + `Iris` + `Lithium` + `ModernFix` + `FerriteCore` + `ImmediatelyFast` + `EntityCulling`
 * **Texturas inclusas:**

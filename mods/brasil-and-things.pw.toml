@@ -1,0 +1,13 @@
+name = "Brazil and Things"
+filename = "brasilcoisas-2.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qYURDg8B/versions/BUDf59Cj/brasilcoisas-2.1.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "7359ef26ad685c5be6941629fdec55193c53a093528a25c156d4999c76ba15ba0e8f322b606a8a9e16ce95fa8f5dfe3574e8204bd59075633f41dd777342a27b"
+
+[update]
+[update.modrinth]
+mod-id = "qYURDg8B"
+version = "BUDf59Cj"
