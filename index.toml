@@ -235,6 +235,11 @@ hash = "c7357fe35a664e150b42702dba2e4501dc062c62827576d959d2321b6db3d86b"
 metafile = true
 
 [[files]]
+file = "mods/comforts.pw.toml"
+hash = "36f2f6e74b7dbeccb504572d47006582207544fa234a095093b97adfc7ecd5ac"
+metafile = true
+
+[[files]]
 file = "mods/coroutil-neoforge-1.21.0-1.3.8.pw.toml"
 hash = "bddda563e7d3630e27480406e51c54de57c4ce3d05de55a031c17a01d80bd6e1"
 metafile = true
@@ -242,6 +247,11 @@ metafile = true
 [[files]]
 file = "mods/corpse-neoforge-1.21.1-1.1.22.pw.toml"
 hash = "05e9852efb4296a409e9f4a59ca3e8b6f96315cca500173c12e6018a10acba66"
+metafile = true
+
+[[files]]
+file = "mods/cosmetic-armor-reworked-forked.pw.toml"
+hash = "a46ca4af9976720616c93d993965bd15317ed82746230c702c55eaf447be88fd"
 metafile = true
 
 [[files]]
