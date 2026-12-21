@@ -480,11 +480,6 @@ hash = "b2d547fd43991a87da5d46187d747d4805eb71c489528eb0bccd981f68b08c85"
 metafile = true
 
 [[files]]
-file = "mods/true-ending.pw.toml"
-hash = "01ceaadc4312cec47b35c619dec9875fd5600e81202980afe79f27c91d6ac311"
-metafile = true
-
-[[files]]
 file = "mods/veinminer-client-neoforge-2.14.1+1.21.1.pw.toml"
 hash = "a4b4136503bad68fdcebf4778a0b673dbb26f7c62021c9519ae3217735db6fe7"
 metafile = true
