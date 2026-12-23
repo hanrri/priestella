@@ -598,3 +598,13 @@ metafile = true
 file = "shaderpacks/MakeUp-UltraFast-9.6b.pw.toml"
 hash = "ad3cbcadac1866909973247d3a8e53563f1289ef946e2227f8cc301864bcc9f8"
 metafile = true
+
+[[files]]
+file = "shaderpacks/mellow.pw.toml"
+hash = "61d64fa9d3d8ff6e03630a4e5358c1517afc66c074e868d7d9ab1e2c8c7dd7c8"
+metafile = true
+
+[[files]]
+file = "shaderpacks/miniature-shader.pw.toml"
+hash = "ef5725a80fad1f9ffe4715a36772e12bf1ca0415894016fc834b0014beba1455"
+metafile = true

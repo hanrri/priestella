@@ -65,14 +65,16 @@ O repositório mudou de `hanrri-modpack` para `priestella`. O endereço antigo a
   * *Estilo base (escolha um):* `Whimscape`, `Faithful 32x` ou `Bare Bones` (visual dos trailers)
   * *Visual:* `Fresh Animations` (mobs animados, com `EMF` + `ETF`), `Better Leaves` (folhas volumosas), `Fancy Crops` (plantações mais bonitas), `Fast Better Grass` (grama nas laterais dos blocos), `Enchant Icons` (ícones e cores nos encantamentos), `Simple Grass Flowers` e `Ashen Simple Glass`
   * *Conforto:* `Default Dark Mode` e `Low On Fire` (fogo menor na tela)
-* **Shaders inclusos:** `Complementary Reimagined` (bonito) e `MakeUp - Ultra Fast` (leve)
+* **Shaders inclusos:** `Complementary Reimagined` (bonito, pesado), `MakeUp - Ultra Fast` (médio), `Mellow` (leve, visual de pintura) e `Miniature` (levíssimo, cara de vanilla com sombras e reflexos)
 
 ---
 
 ## Dicas rápidas
 
 * **Texturas recomendadas:** em *Opções → Pacotes de Recursos*, ative nesta ordem (de cima para baixo): **Low On Fire**, **Enchant Icons**, **Fresh Animations**, **Fancy Crops**, **Better Leaves**, **Fast Better Grass**, **Default Dark Mode** e, por último, o estilo base (**Whimscape**, **Faithful 32x** ou **Bare Bones**).
-* **PC mais fraco (iGPU)?** Se o FPS cair, desligue primeiro o **Better Leaves** e depois o **Fresh Animations**.
+* **PC mais fraco (iGPU)?** Se o FPS cair, desligue primeiro o **Better Leaves** e depois o **Fresh Animations**. Use só **um** estilo base (Whimscape, Faithful 32x ou Bare Bones): o Faithful 32x gasta 4× mais memória de vídeo.
+* **Shader em iGPU:** prefira o **Mellow** (perfil *Fast*, com *Dynamic Shadows* desligado, que já é o padrão) ou o **Miniature**. Sombras em tempo real são o que mais derruba o FPS em qualquer shader.
+* **Esconder a armadura:** no inventário, o botão do **Cosmetic Armor** abre os slots cosméticos. Item num slot cosmético aparece no lugar da armadura de verdade; o botãozinho em cada slot liga ou desliga a exibição daquela peça.
 * **Dormir no servidor:** basta **1 jogador** dormir para passar a noite.
 * **Chat de voz no multiplayer:** o *Simple Voice Chat* já vem configurado no servidor; é só entrar e apertar `V` para abrir o menu.
 
