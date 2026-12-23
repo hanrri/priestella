@@ -445,6 +445,11 @@ hash = "f02352ef5f20d6dbff17088a60dc2e55a03707d41b45616634b8b70df31f200b"
 metafile = true
 
 [[files]]
+file = "mods/rpg-hud.pw.toml"
+hash = "9f4c81eb2216af95297a1856fdbfb5eb27e319c5a3ae437487125d89ee84b892"
+metafile = true
+
+[[files]]
 file = "mods/silent-gear-1.21.1-neoforge-4.2.6.pw.toml"
 hash = "972c821afbd10f7cd625e533d69302983647d0495c7fccf7929d0813eec76baf"
 metafile = true
@@ -587,6 +592,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/enchant icons 1.21 v1.3.pw.toml"
 hash = "8e7ab017bb79318e577c406d37e7f94ad680952879dd3939b6df8c2012dc99bd"
+metafile = true
+
+[[files]]
+file = "resourcepacks/unique-dark.pw.toml"
+hash = "3691bef5b7e88228716146a91d76512bdc84d120b66afa68d9b3d144cd84edda"
 metafile = true
 
 [[files]]
