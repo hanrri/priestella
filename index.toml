@@ -250,11 +250,6 @@ hash = "05e9852efb4296a409e9f4a59ca3e8b6f96315cca500173c12e6018a10acba66"
 metafile = true
 
 [[files]]
-file = "mods/cosmetic-armor-reworked-forked.pw.toml"
-hash = "a46ca4af9976720616c93d993965bd15317ed82746230c702c55eaf447be88fd"
-metafile = true
-
-[[files]]
 file = "mods/create-1.21.1-6.0.10.pw.toml"
 hash = "393bcb40b88ae000076c32b3573ee814471e7f5f7403e6c9cd2d9ddb5a2539ce"
 metafile = true
@@ -322,6 +317,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling-neoforge-1.12.3-mc1.21.1.pw.toml"
 hash = "dffb3d4435a6bc99014aef133f64659a5ba966f00aa20dd049408bd77d4ab9bd"
+metafile = true
+
+[[files]]
+file = "mods/eunomia.pw.toml"
+hash = "fa5608d8232819fafca3d4f7dc9aa7f4b01416a20c8c48ec6e374f69466b9a26"
 metafile = true
 
 [[files]]
@@ -435,6 +435,11 @@ hash = "69a5344c2bbd560036c4ae1d49f6bf74cd7fc9bca45bdc078376fc61936d8384"
 metafile = true
 
 [[files]]
+file = "mods/music-player.pw.toml"
+hash = "834f3f6254eb2c8124b8c213c9068e26bc13344b561d1ab17ac3d5801ec4072f"
+metafile = true
+
+[[files]]
 file = "mods/nullscape.pw.toml"
 hash = "dcfbfa39abeaba554c2c5323f9b9a3ec58dfc386aca2d237f73948abdbdc7125"
 metafile = true
@@ -495,6 +500,11 @@ hash = "b2d547fd43991a87da5d46187d747d4805eb71c489528eb0bccd981f68b08c85"
 metafile = true
 
 [[files]]
+file = "mods/u-team-core.pw.toml"
+hash = "e2c1a10293c871403d51f5d499ef0391fe82d85cbb9c08a6d5660ae398b5fea3"
+metafile = true
+
+[[files]]
 file = "mods/veinminer-client-neoforge-2.14.1+1.21.1.pw.toml"
 hash = "a4b4136503bad68fdcebf4778a0b673dbb26f7c62021c9519ae3217735db6fe7"
 metafile = true
@@ -532,6 +542,11 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "1f47c89af2b4c6ab92735d68e58412d0b369f7035818e58d02f5982f7fc1186a"
+metafile = true
+
+[[files]]
+file = "mods/zannaghs-armor-hider.pw.toml"
+hash = "dd6d17445b1363ca96b1d54738fc7b6555d3b0e525932316743ba0a7bea7a442"
 metafile = true
 
 [[files]]

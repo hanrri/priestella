@@ -58,7 +58,7 @@ O repositório mudou de `hanrri-modpack` para `priestella`. O endereço antigo a
 
 ### Multiplayer, Qualidade de Vida & Visual
 * **Simple Voice Chat** *(chat de voz por proximidade)* + **e4mc** *(abrir para LAN sem VPN)*
-* **Bridging Mod** *(colocar blocos na frente/embaixo sem mirar no bloco, como no Bedrock)*, **RPG-HUD** *(vida, fome e XP em barras com números, estilo RPG)*, **MikasRevs Phone**, **Corpse**, **InventoryHUD+**, **VeinMiner**, **FallingTree**, **Carry On**, **Emotecraft** & **What Are They Up To (Watut)**
+* **Bridging Mod** *(colocar blocos na frente/embaixo sem mirar no bloco, como no Bedrock)*, **RPG-HUD** *(vida, fome e XP em barras com números, estilo RPG)*, **Armor Hider** *(esconder cada peça da armadura)*, **Music Player** *(ouvir música no jogo)*, **MikasRevs Phone**, **Corpse**, **InventoryHUD+**, **VeinMiner**, **FallingTree**, **Carry On**, **Emotecraft** & **What Are They Up To (Watut)**
 * **Xaero's Minimap & World Map**, **EMI + JEI**, **Jade**, **AppleSkin**, **Just Zoom**, **Sound Physics Remastered** & **LambDynamicLights**
 * **Performance:** `Sodium` + `Iris` + `Lithium` + `ModernFix` + `FerriteCore` + `ImmediatelyFast` + `EntityCulling`
 * **Texturas inclusas:**
@@ -75,7 +75,8 @@ O repositório mudou de `hanrri-modpack` para `priestella`. O endereço antigo a
 * **Texturas recomendadas:** em *Opções → Pacotes de Recursos*, ative nesta ordem (de cima para baixo): **Low On Fire**, **Enchant Icons**, **Fresh Animations**, **Fancy Crops**, **Better Leaves**, **Fast Better Grass**, **Unique Dark** e, por último, o estilo base (**Whimscape**, **Faithful 32x** ou **Bare Bones**).
 * **PC mais fraco (iGPU)?** Se o FPS cair, desligue primeiro o **Better Leaves** e depois o **Fresh Animations**. Use só **um** estilo base (Whimscape, Faithful 32x ou Bare Bones): o Faithful 32x gasta 4× mais memória de vídeo.
 * **Shader em iGPU:** prefira o **Mellow** (perfil *Fast*, com *Dynamic Shadows* desligado, que já é o padrão) ou o **Miniature**. Sombras em tempo real são o que mais derruba o FPS em qualquer shader.
-* **Esconder a armadura:** no inventário, o botão do **Cosmetic Armor** abre os slots cosméticos. Item num slot cosmético aparece no lugar da armadura de verdade; o botãozinho em cada slot liga ou desliga a exibição daquela peça.
+* **Esconder a armadura:** aperte **J** para abrir o **Armor Hider** e escolha, peça por peça (capacete, peitoral, calça, botas, mão secundária), se ela aparece, some ou fica transparente. **K** liga/desliga tudo de uma vez. Os outros jogadores também veem.
+* **Música:** aperte **F8** para abrir o **Music Player**: crie uma playlist e adicione músicas buscando no YouTube/SoundCloud, colando um link ou carregando arquivos/pastas do seu PC. Só você escuta.
 * **Dormir no servidor:** basta **1 jogador** dormir para passar a noite.
 * **Chat de voz no multiplayer:** o *Simple Voice Chat* já vem configurado no servidor; é só entrar e apertar `V` para abrir o menu.
 

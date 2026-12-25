@@ -1,0 +1,13 @@
+name = "Music Player"
+filename = "music_player-neoforge-1.21.1-2.7.5.395.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/jD6r2uLf/versions/Es9XfV0s/music_player-neoforge-1.21.1-2.7.5.395.jar"
+hash-format = "sha512"
+hash = "7abcc01bb092a913e89c8ca32edbd42a8030f86a34b321aa456f56aeda03132f83a2066083eb9dd246772ab640944b99760edf69c6cbfb1cd5ba9dbf354f6056"
+
+[update]
+[update.modrinth]
+mod-id = "jD6r2uLf"
+version = "Es9XfV0s"
